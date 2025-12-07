@@ -1,0 +1,13 @@
+Toplam Eleman Sayisi: 9
+
+BUBBLE SORT
+Adim Sayisi: 54
+Islem Suresi: 0.00001460 saniye
+
+SELECTION SORT
+Adim Sayisi: 44
+Islem Suresi: 0.00000700 saniye
+
+KARSILASTIRMA
+Selection Sort daha az adim kullanmistir.
+Selection Sort daha hizlidir.
